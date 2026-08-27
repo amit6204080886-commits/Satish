@@ -1,0 +1,6 @@
+{
+  "name": "Sacred Heart School",
+  "description": "A premium, modern, professional, and fully responsive school website for Sacred Heart School featuring academics, campus life, admissions, gallery, mandatory disclosure, and interactive notices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
